@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeCart | Modern E-Commerce</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Luxe<span>Cart</span>.</a>
+            
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#offers">Deals</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <a href="#"><i class="fas fa-search"></i></a>
+                <a href="#"><i class="fas fa-user"></i></a>
+                <a href="#"><i class="fas fa-shopping-cart"></i><span class="cart-count">2</span></a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1>New Summer Collection 2024</h1>
+            <p>Discover the latest trends in fashion. Up to 40% off on all new arrivals.</p>
+            <a href="#products" class="btn primary-btn">Shop Now</a>
+        </div>
+    </header>
+
+    <section id="categories" class="section">
+        <div class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="category-grid">
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=600&q=80" alt="Women's Fashion">
+                    <div class="category-info">
+                        <h3>Women</h3>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1488161628813-99425205f28d?auto=format&fit=crop&w=600&q=80" alt="Men's Fashion">
+                    <div class="category-info">
+                        <h3>Men</h3>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1523293188086-b51292955f2c?auto=format&fit=crop&w=600&q=80" alt="Accessories">
+                    <div class="category-info">
+                        <h3>Accessories</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Trending Products</h2>
+            
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="discount-tag">-20%</span>
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80" alt="Red Nike Shoes">
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <span class="category">Footwear</span>
+                        <h4>Urban Sport Runners</h4>
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                        <div class="price">$120.00 <span class="old-price">$150.00</span></div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=600&q=80" alt="Denim Jacket">
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <span class="category">Outerwear</span>
+                        <h4>Classic Denim Jacket</h4>
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <div class="price">$85.00</div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="discount-tag">New</span>
+                        <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=600&q=80" alt="Sunglasses">
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <span class="category">Accessories</span>
+                        <h4>Aviator Sunglasses</h4>
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i>
+                        </div>
+                        <div class="price">$45.00</div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=600&q=80" alt="Polaroid Camera">
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <span class="category">Electronics</span>
+                        <h4>Retro Instant Camera</h4>
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <div class="price">$99.00</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="offers" class="offer-section">
+        <div class="offer-content">
+            <h2>End of Season Sale!</h2>
+            <p>Get an extra 20% off on orders above $200. Use code: <strong>SAVE20</strong></p>
+            <a href="#products" class="btn secondary-btn">View Offers</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <h3>LuxeCart.</h3>
+                <p>Your one-stop destination for premium fashion and lifestyle products. Quality guaranteed.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 LuxeCart. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
